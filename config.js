@@ -15,7 +15,7 @@ window.GARDEN_CONFIG = {
     signature: '',
   },
   music: {
-    title: 'La nostra canzone',
+    title: '!ly',
     artist: 'Thasup ft. Coez ',
     file: 'assets/music/thasup - !ly (Visual Video) ft. Coez.mp3',
     cover: 'assets/images/music.cover.jpg', 

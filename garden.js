@@ -1,4 +1,3 @@
-/* Forme vettoriali della Lycoris e atmosfera del giardino. */
 (() => {
   const svg = document.querySelector('#lilies');
   const garden = document.querySelector('#garden');
