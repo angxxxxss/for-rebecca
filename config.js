@@ -1,4 +1,3 @@
-/* Modifica questo file per personalizzare il regalo. Usa percorsi relativi al sito. */
 window.GARDEN_CONFIG = {
   recipient: 'Rebecca',
   title: 'Il giardino incantato del nostro amore',
@@ -6,7 +5,7 @@ window.GARDEN_CONFIG = {
   letter: {
     title: 'Buon compleanno, amore mio ♡',
     paragraphs: [
-      'Ti regalerei tutti i fiori del mondo, ma ho preferito creare un piccolo giardino che non smetterà mai di fiorire, proprio come quello che provo per te.',
+      'Spero ti piacciano i tuoi gigli blu con l\'interno viola, sono quelli che tu hai sempre amato, proprio come mi dissi quando ci stavamo conoscendo , devo dire che mi hai fatto sentire amato in modo speciale, ecco perché ho deciso di regalarti questo piccolo giardino incantato, dove potrai trovare i tuoi fiori preferiti e ricordarti quanto ti amo.',
       'Volevo regalarti qualcosa di diverso, qualcosa che fosse soltanto tuo e che potesse ricordarti, ogni volta che lo guarderai, quanto sei speciale per me.',
       'Questi fiori non appassiranno mai. Ogni volta che vorrai, potrai tornare qui e ricordarti quanto sei importante per me.',
       'Spero che questo piccolo angolo di mondo riesca a farti sorridere, anche quando non sono accanto a te.',
@@ -17,10 +16,10 @@ window.GARDEN_CONFIG = {
   },
   music: {
     title: 'La nostra canzone',
-    artist: '',
-    file: 'assets/music/song.mp3',
-    cover: '', // Inserisci 'assets/images/cover.jpg' quando avrai caricato la copertina.
-    dedication: 'Ci sono emozioni che non riesco a spiegare a parole. Per questo voglio dedicartele attraverso questa canzone. Ogni volta che la ascolterai, spero che penserai a noi. ♡',
+    artist: 'Thasup ft. Coez ',
+    file: 'assets/music/thasup - !ly (Visual Video) ft. Coez.mp3',
+    cover: 'assets/images/music.cover.jpg', 
+    dedication: 'Ogni volta che ascolterai questa canzone, ricorderai il nostro amore e quanto sei importante per me. Per questo voglio dedicartele attraverso questa canzone. Ogni volta che la ascolterai, spero che penserai a noi. ♡',
     volume: 0.65,
     loop: false,
   },
